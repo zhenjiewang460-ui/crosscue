@@ -1,0 +1,40 @@
+✔ clearance matches the worked example in Traffic Signs Manual ch. 6 (7 m: 6 s at 1.2 m/s, 7 s at 1.0 m/s) (2.7632ms)
+✔ crossing time: a 0.8 m/s walker fails a wide road that a 1.2 m/s walker clears (2.2822ms)
+✔ each need produces the right barrier (1.1973ms)
+✔ unknown is never treated as pass (1.1781ms)
+✔ search agrees with brute force on 1,500 tiny networks: reachability, quickest time, cheapest fixes (8026.0087ms)
+ℹ clear 1130, needing fixes 364, too large to enumerate 6, exact-mode gap 0, default-mode gap 0
+✔ an independent audit finds nothing wrong with any "clear" route (40 cities) (9243.5562ms)
+✔ fixing more never closes a trip, and a blocked trip opens with its own bundle (4672.812ms)
+✔ relaxing any single need never makes a trip slower or harder (1339.2204ms)
+✔ step-free baseline avoids steps but still walks into timing and information barriers (271.1644ms)
+✔ a barrier-free way that is far too long does not count, and relaxing the detour limit brings it back (3.9971ms)
+✔ same seed, same city (26.3759ms)
+✔ a repaired barrier is paid for once, even when the trip crosses it twice to reach a seat (1.7789ms)
+✔ a tired-day margin never declares a crossing safe that the plain speed fails (1.3797ms)
+✔ a slower way that passes a seat is kept, because the quicker way may run out of rest later (1.2333ms)
+ℹ tests 14
+ℹ suites 0
+ℹ pass 14
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 24047.2424
+
+✔ planner stays in budget, never loses ground, and every trip it claims is really open (5017.066ms)
+✔ bundle planner against the true optimum on small networks (15275.5517ms)
+ℹ 60 networks: bundle planner reaches 100.0% of the optimal gain on average, optimal in 60; one-at-a-time reaches 93.9%
+✔ complement case: neither fix alone opens the trip, both together do (5.8148ms)
+✔ fair mode spends its first bundle on the worst-served group and stays in budget (4309.0433ms)
+✔ openAt reads a curve (0.8402ms)
+✔ King’s Cross network keeps every missing OpenStreetMap tag as unknown (2781.8993ms)
+✔ every method pays the same price for the same item, also where the map has blanks (2358.9261ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 30171.0287

@@ -1,0 +1,36 @@
+[
+ {"id": "a", "lines": [
+  "This walk is three hundred and thirty metres, from a ferry pier to a rail station.",
+  "A step-free route planner would offer it to anyone.",
+  "For this blind person with a long cane, it is blocked."]},
+ {"id": "b", "lines": [
+  "At one crossing, the signal makes no sound, and the kerb has no tactile paving.",
+  "Add the sound. The trip is still blocked.",
+  "Lay the paving instead. Still blocked.",
+  "Do both, and the trip opens."]},
+ {"id": "c", "lines": [
+  "That is the idea behind CrossCue. Barriers close trips in sets, so fixes have to come in sets."]},
+ {"id": "d", "lines": [
+  "CrossCue checks a trip against what a person needs. Time to cross, places to rest, and a cue they can use at each turn.",
+  "This road is eighteen metres wide. Someone at the standard design speed is across in time.",
+  "At eight tenths of a metre per second, you are still in the road when the traffic starts.",
+  "One longer green opens this trip."]},
+ {"id": "e", "lines": [
+  "Someone who follows one step at a time gets one instruction, with a picture and a landmark they can look for."]},
+ {"id": "f", "lines": [
+  "Now the city's side. We have thirty points of work to spend.",
+  "Fixing the busiest spots first opens seventeen more trips. Buying the best single fix each time opens thirty-four. CrossCue's sets open forty-two.",
+  "Each number on the map is a set, with the trips it opens.",
+  "You can also ask it to help the worst-served group first."]},
+ {"id": "g", "lines": [
+  "This is King's Cross in London, from OpenStreetMap.",
+  "Here, a blank on the map never counts as safe. For a wheelchair user, only two of twenty-one trips can be confirmed.",
+  "CrossCue asks what to check. Answer on the street, and the route updates."]},
+ {"id": "h", "lines": [
+  "We tested the method on simulated districts. We planned with half the trips, and scored the other half.",
+  "With sets, seventy-nine percent of those trips work. With the best single fixes, sixty-nine. Busiest first, sixty-three.",
+  "For very small budgets, single fixes do slightly better.",
+  "No people took part yet. Testing it with disabled travellers comes next."]},
+ {"id": "i", "lines": [
+  "CrossCue is one file that works offline. Find the set of fixes that opens the trip."]}
+]

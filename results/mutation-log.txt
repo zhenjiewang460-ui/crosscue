@@ -1,0 +1,14 @@
+caught    unknown counts as pass  <- ✖ unknown is never treated as pass
+caught    no start delay when retiming  <- ✖ crossing time: a 0.8 m/s walker fails a wide road that a 1.2 m/s walker clears
+caught    seat reserve never resets  <- ✖ search agrees with brute force on 1,500 tiny networks: reachability, quickest time, cheapest fixes
+caught    seat reserve ignored  <- ✖ search agrees with brute force on 1,500 tiny networks: reachability, quickest time, cheapest fixes
+caught    cue memory off by one  <- ✖ search agrees with brute force on 1,500 tiny networks: reachability, quickest time, cheapest fixes
+caught    cue does not refresh memory  <- ✖ search agrees with brute force on 1,500 tiny networks: reachability, quickest time, cheapest fixes
+caught    dominance ignores seat reserve  <- ✖ a slower way that passes a seat is kept, because the quicker way may run out of rest later
+caught    dominance ignores cue memory  <- ✖ search agrees with brute force on 1,500 tiny networks: reachability, quickest time, cheapest fixes
+caught    raised kerb also needs tactile  <- ✖ each need produces the right barrier
+caught    same barrier charged twice  <- ✖ a repaired barrier is paid for once, even when the trip crosses it twice to reach a seat
+caught    detour limit ignored  <- ✖ search agrees with brute force on 1,500 tiny networks: reachability, quickest time, cheapest fixes
+caught    planner ignores budget  <- ✖ planner stays in budget, never loses ground, and every trip it claims is really open
+caught    fixes sorted by time before effort  <- ✖ search agrees with brute force on 1,500 tiny networks: reachability, quickest time, cheapest fixes
+13/13 mutations caught

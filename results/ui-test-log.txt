@@ -1,0 +1,58 @@
+blocked trip: one fix is not enough, both open it (12.8s)
+  ok   two fixes offered (2)
+  ok   starts blocked
+  ok   first alone: still blocked
+  ok   second alone: still blocked
+  ok   both: works
+  ok   undo
+  ok   no script errors
+  ok   no network requests
+every person, every place pair renders on both maps (10.0s)
+  ok   84 renders, bad: []
+  ok   no script errors
+  ok   no network requests
+survey answers change the verdict; survey sheet downloads (11.3s)
+  ok   needs a check
+  ok   csv
+  ok   all answered yes: works
+  ok   answer no re-plans
+  ok   no script errors
+  ok   no network requests
+city: budget, groups (worker), fairness, work list (18.1s)
+  ok   more budget, more trips 102 to 104
+  ok   fair plan
+  ok   worker replans for four groups
+  ok   csv
+  ok   no script errors
+  ok   no network requests
+keyboard only: change person, step through directions, pan map (9.0s)
+  ok   skip link first
+  ok   arrow picks next person
+  ok   focus kept after redraw
+  ok   Enter, Enter moves two steps
+  ok   map pans
+  ok   no script errors
+  ok   no network requests
+accessibility: names, contrast, targets, headings, no sideways scroll (16.4s)
+  ok   #who=cane 1440: clean
+  ok   no errors
+  ok   #v=city 1440: clean
+  ok   no errors
+  ok   #v=evidence 1440: clean
+  ok   no errors
+  ok   #map=kx&who=stick 1440: clean
+  ok   no errors
+  ok   #who=wheel 390: clean
+  ok   no errors
+  ok   #v=evidence 390: clean
+  ok   no errors
+  ok   #v=city 390: clean
+  ok   no errors
+  ok   #who=cane 720: clean
+  ok   no errors
+reduced motion and crossing clock (5.7s)
+  ok   plays
+  ok   no script errors
+  ok   no network requests
+
+all passed

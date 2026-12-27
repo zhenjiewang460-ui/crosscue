@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline' blob:; worker-src blob:; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<meta name="description" content="CrossCue checks whether a trip works for a particular person, and tells a city which fixes open it.">
+<title>CrossCue</title>
+<style>/*CSS*/</style>
+</head>
+<body>
+<a class="skip" href="#side">Skip to trip settings</a>
+<header>
+  <div class="brand"><svg viewBox="0 0 44 44" aria-hidden="true"><rect width="44" height="44" rx="5" fill="#E3AE3A"/><g fill="#12263A"><circle cx="10" cy="10" r="3.4"/><circle cx="22" cy="10" r="3.4"/><circle cx="34" cy="10" r="3.4"/><circle cx="10" cy="22" r="3.4"/><circle cx="34" cy="22" r="3.4"/><circle cx="10" cy="34" r="3.4"/><circle cx="22" cy="34" r="3.4"/><circle cx="34" cy="34" r="3.4"/></g><circle cx="22" cy="22" r="5.6" fill="#1F4BD8"/></svg><h1>CrossCue</h1></div>
+  <nav aria-label="Views"><button data-view="trip" aria-pressed="true">Plan a trip</button><button data-view="city" aria-pressed="false">Fix the city</button><button data-view="evidence" aria-pressed="false">Evidence</button></nav>
+  <label class="mapsel">Map <select id="map"><option value="sim">Tern Quay (simulated)</option><option value="kx">King’s Cross, London (OpenStreetMap)</option></select></label>
+</header>
+<main>
+  <section id="side" tabindex="-1" aria-label="Settings"></section>
+  <section id="stage" aria-label="Map">
+    <div id="mapwrap"><svg id="mapsvg" role="img" tabindex="0" aria-label="Map"></svg>
+      <div class="zoom"><button id="zin" aria-label="Zoom in">+</button><button id="zout" aria-label="Zoom out">−</button><button id="zfit" aria-label="Fit the map">Fit</button></div>
+      <div id="key"></div><div id="credit"></div></div>
+    <div id="dock"></div>
+  </section>
+  <section id="panel" aria-label="Result" tabindex="-1"></section>
+</main>
+<section id="evidence" hidden></section>
+<div id="live" class="sr" aria-live="polite"></div>
+<div id="tip" hidden></div>
+<script>/*JS*/</script>
+</body>
+</html>
